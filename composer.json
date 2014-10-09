@@ -1,0 +1,12 @@
+{
+    "name": "moe/subsite-config",
+    "description": "",
+    "type": "silverstripe-module",
+    "authors": [
+        {
+            "name": "Chris Turner",
+            "email": "***REDACTED-EMAIL***"
+        }
+    ],
+    "minimum-stability": "dev"
+}
